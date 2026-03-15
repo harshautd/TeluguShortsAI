@@ -1,0 +1,8 @@
+streamlit
+google-generativeai
+mlx-whisper
+moviepy==1.0.3
+imageio-ffmpeg
+Pillow
+numpy
+pydub
